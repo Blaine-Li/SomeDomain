@@ -851,6 +851,7 @@ rules:
   - DOMAIN-SUFFIX,bilibili.tv,国内
   - DOMAIN-SUFFIX,biligame.com,国内
   - DOMAIN-SUFFIX,biligame.net,国内
+  - DOMAIN-SUFFIX,biliimg.com,国内
   - DOMAIN-SUFFIX,bilivideo.cn,国内
   - DOMAIN-SUFFIX,bilivideo.com,国内
   - DOMAIN-SUFFIX,hdslb.com,国内
