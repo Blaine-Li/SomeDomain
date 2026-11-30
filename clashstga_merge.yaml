@@ -520,6 +520,7 @@ rules:
   - DOMAIN,wmsjsteam.com,国内
   - DOMAIN,dl.steam.clngaa.com,国内
   - DOMAIN,dl.steam.ksyna.com,国内
+  - DOMAIN,gstore.val.manlaxy.com,国内
   - DOMAIN,st.dl.bscstorage.net,国内
   - DOMAIN,st.dl.eccdnx.com,国内
   - DOMAIN,st.dl.pinyuncloud.com,国内
@@ -528,6 +529,7 @@ rules:
   - DOMAIN,steampowered.com.8686c.com,国内
   - DOMAIN,steamstatic.com.8686c.com,国内
   - DOMAIN-SUFFIX,foxmail.com,国内
+  - DOMAIN-SUFFIX,gcloudsvcs.com,国内
   - DOMAIN-SUFFIX,gtimg.com,国内
   - DOMAIN-SUFFIX,idqqimg.com,国内
   - DOMAIN-SUFFIX,igamecj.com,国内
@@ -838,6 +840,12 @@ rules:
   - DOMAIN-SUFFIX,zhuihd.com,国内
   - DOMAIN-SUFFIX,cmbchina.com,国内
   - DOMAIN-SUFFIX,95516.com,国内
+  - DOMAIN,cn.download.nvidia.com,国内
+  - DOMAIN-SUFFIX,made-in-china.com,国内
+  - DOMAIN-SUFFIX,micstatic.com,国内
+  - DOMAIN-SUFFIX,focuschina.com,国内
+  - DOMAIN-SUFFIX,vemic.com,国内
+  - DOMAIN-SUFFIX,trademessenger.com,国内
   - DOMAIN,apiintl.biliapi.net,国内
   - DOMAIN,upos-hz-mirrorakam.akamaized.net,国内
   - DOMAIN-SUFFIX,acg.tv,国内
